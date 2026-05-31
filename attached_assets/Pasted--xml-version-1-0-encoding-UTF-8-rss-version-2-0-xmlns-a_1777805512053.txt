@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Trichy Insight — திருச்சி செய்திகள்</title>
+    <link>https://trichyinsight.online</link>
+    <description>திருச்சிராப்பள்ளி மாவட்டத்தின் முக்கிய செய்திகள் | Trichy latest news in Tamil</description>
+    <language>ta</language>
+    <atom:link href="https://trichyinsight.online/api/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sun, 03 May 2026 10:50:08 GMT</lastBuildDate>
+    <ttl>30</ttl>
+    
+    <item>
+      <title>திருச்சியில் கலாச்சார அதிர்ச்சி! ₹1000 கட்டணத்தில் அந்நியர் சந்திப்பு!</title>
+      <link>https://trichyinsight.online/news/trichy-strangers-meet-and-trips-controversy-raam-restaurant</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-strangers-meet-and-trips-controversy-raam-restaurant</guid>
+      <description>திருச்சியில் முன்பின் தெரியாதவர்கள் சந்தித்து பழகும் புதிய கலாச்சாரம் நுழைந்துள்ளது. 1000 ரூபாய் கட்டணத்தில் நடக்கும் இந்த நிகழ்வு குறித்து சமூக வலைத்தளங்களில் விவாதம் கிளம்பியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 10:24:21 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777803855819-geminigeneratedimageve0ideve0ideve0i.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>துவாக்குடி மேம்பாலத்தில் பயங்கரம்: லாரிகள் மோதி விபத்து - ஸ்டேரிங்கில் சிக்கிய டிரைவர்!</title>
+      <link>https://trichyinsight.online/news/tuvakudi-flyover-lorry-accident-driver-rescued-trichy</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/tuvakudi-flyover-lorry-accident-driver-rescued-trichy</guid>
+      <description>திருச்சி துவாக்குடி மேம்பாலத்தில் டீசல் இல்லாமல் நின்ற லாரி மீது மற்றொரு லாரி மோதி விபத்து; ஸ்டேரிங்கில் சிக்கிய டிரைவர் போராடி மீட்பு.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 07:11:16 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777792236240-geminigeneratedimagen75ej7n75ej7n75e.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>பட்டப்பகலில் துணிகரம்: திருச்சி பெரிய கம்மாள தெருவில் எக்ஸெல் பைக் திருட்டு - சிசிடிவி வீடியோ!</title>
+      <link>https://trichyinsight.online/news/trichy-big-kammala-street-bike-theft-cctv-footage-viral</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-big-kammala-street-bike-theft-cctv-footage-viral</guid>
+      <description>திருச்சி பெரிய கம்மாள தெருவில் வீட்டின் முன்பு நிறுத்தி வைக்கப்பட்டிருந்த இருசக்கர வாகனத்தை மர்ம நபர் திருடிச் செல்லும் சிசிடிவி காட்சி வெளியாகி மக்களிடையே அச்சத்தை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 06:38:16 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777790290691-geminigeneratedimage8l17g98l17g98l17.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் சினிமா பாணி கொள்ளை: 1 கிலோ தங்கம் மீட்பு - ஊழியரே காட்டிக்கொடுத்த பகீர் பின்னணி!</title>
+      <link>https://trichyinsight.online/news/trichy-gun-point-gold-robbery-employee-arrested-maharashtra-gang</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-gun-point-gold-robbery-employee-arrested-maharashtra-gang</guid>
+      <description>திருச்சியில் துப்பாக்கி முனையில் ஒரு கிலோ தங்கம் கொள்ளையடிக்கப்பட்ட வழக்கில் நகைக்கடை ஊழியர் மற்றும் மராட்டிய கொள்ளை கும்பலை போலீசார் அதிரடியாக கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 06:32:48 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777789958066-geminigeneratedimage2if6km2if6km2if6.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் இன்று நீட் தேர்வு: 11 மையங்களில் 6688 மாணவர்கள் மோதல்!</title>
+      <link>https://trichyinsight.online/news/neet-ug-2026-trichy-exam-centers-full-details</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/neet-ug-2026-trichy-exam-centers-full-details</guid>
+      <description>திருச்சியில் இன்று நடைபெறும் நீட் தேர்விற்காக 11 மையங்கள் அமைக்கப்பட்டு, 6 ஆயிரத்து 688 மாணவர்கள் தேர்வு எழுத உள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 04:57:47 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777784241184-geminigeneratedimagetsy2qutsy2qutsy2.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சி திமுகவினருக்கு அன்பில் மகேஸ் போட்ட அதிரடி ஆர்டர்!</title>
+      <link>https://trichyinsight.online/news/anbil-mahesh-instruction-to-trichy-dmk-agents-counting-day</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/anbil-mahesh-instruction-to-trichy-dmk-agents-counting-day</guid>
+      <description>வாக்கு எண்ணிக்கையின் போது கடைசி சுற்று வரை கண் இமைக்காமல் விழிப்புடன் இருக்க வேண்டும் என திருச்சி திமுக முகவர்களுக்கு அமைச்சர் அன்பில் மகேஸ் அறிவுறுத்தியுள்ளார்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 02:50:21 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777776612576-geminigeneratedimageycfdsdycfdsdycfd.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>சித்தி வீட்டில் கைவரிசை காட்டிய சிறுவன்: திருச்சியில் பரபரப்பு</title>
+      <link>https://trichyinsight.online/news/trichy-boy-steals-jewelry-from-aunt-house-arrested</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-boy-steals-jewelry-from-aunt-house-arrested</guid>
+      <description>திருச்சியில் ஆதரவு கொடுத்த சித்தி வீட்டிலேயே 38 கிராம் நகைகளை திருடி நண்பர்களுடன் சேர்ந்து விற்ற சிறுவன் உட்பட 3 பேர் சிக்கினர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 02:27:26 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777775222599-geminigeneratedimageliqt3rliqt3rliqt.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சி ஏர்போர்ட்டில் பரபரப்பு: 6 கிலோ தங்கம் பறிமுதல்!</title>
+      <link>https://trichyinsight.online/news/trichy-airport-gold-seized-singapore-indigo-flight</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-airport-gold-seized-singapore-indigo-flight</guid>
+      <description>சிங்கப்பூரில் இருந்து திருச்சி வந்த இண்டிகோ விமான பயணிகளிடம் இருந்து 6 கிலோ தங்கம் பறிமுதல் செய்யப்பட்டுள்ளது. அதிகாரிகளின் அதிரடி சோதனையால் விமான நிலையத்தில் பெரும் பரபரப்பு ஏற்பட்டது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sun, 03 May 2026 02:18:09 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777774661018-geminigeneratedimage1nw65m1nw65m1nw6.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் வெயில் கொடுமை: பஸ் ஹாரன் சத்தத்தால் வாகன ஓட்டிகள் மெண்டல் ஹராஸ்மென்ட்!</title>
+      <link>https://trichyinsight.online/news/trichy-bus-horn-noise-pollution-mental-health-impact</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-bus-horn-noise-pollution-mental-health-impact</guid>
+      <description>திருச்சியில் கொளுத்தும் வெயிலுக்கு நடுவே தனியார் பேருந்துகளின் அதீத ஹாரன் சத்தத்தால் பொதுமக்கள் பெரும் மன உளைச்சலுக்கு ஆளாகி வருகின்றனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 18:37:57 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777747070736-geminigeneratedimageh6wh40h6wh40h6wh.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>சுட்டெரிக்கும் வெயில்: திருச்சியை குளிரவைக்க மாநகராட்சியின் மாஸ்டர் பிளான்!</title>
+      <link>https://trichyinsight.online/news/trichy-corporation-summer-heat-wave-action-plan-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-corporation-summer-heat-wave-action-plan-2026</guid>
+      <description>திருச்சியில் 100 டிகிரியை தாண்டிய வெயிலால் மக்கள் தவிப்பு. பொதுமக்களை பாதுகாக்க தண்ணீர் பந்தல் மற்றும் சிறப்பு மருத்துவ வசதிகளுடன் மாநகராட்சி அதிரடி.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 16:22:42 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777738950553-geminigeneratedimageq1y92jq1y92jq1y9.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>மொபைல் போன் பார்த்ததை கண்டித்த பெற்றோர்: திருச்சியில் கல்லூரி மாணவன் எடுத்த அதிர்ச்சி முடிவு!</title>
+      <link>https://trichyinsight.online/news/trichy-college-student-suicide-due-to-mobile-addiction-warning</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-college-student-suicide-due-to-mobile-addiction-warning</guid>
+      <description>செல்போன் பயன்படுத்தியதை பெற்றோர் கண்டித்ததால் மனமுடைந்த திருச்சி கல்லூரி மாணவர் தூக்கிட்டு தற்கொலை செய்து கொண்ட சம்பவம் சோகத்தை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 15:18:26 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777735078091-geminigeneratedimage747wf6747wf6747w.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>செம கெத்து காட்டும் திருச்சி ஏர்போர்ட்: இனி பஸ் தேவையில்லை - 10 ஏரோ பிரிட்ஜ்களுடன் மெகா அப்டேட்!</title>
+      <link>https://trichyinsight.online/news/trichy-international-airport-new-aero-bridges-update-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-international-airport-new-aero-bridges-update-2026</guid>
+      <description>திருச்சி விமான நிலையத்தில் புதிதாக 5 ஏரோ பிரிட்ஜ்கள் அமைக்கப்பட்டுள்ளதால் சென்னைக்கு அடுத்தபடியாக தமிழகத்தின் மிகப்பெரிய மையமாக திருச்சி உருவெடுத்துள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 14:31:16 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777732198793-geminigeneratedimage2n1okr2n1okr2n1o.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் 105 டிகிரி வெயில்: ஒரு மணி நேர மழையில் குளிர்ந்த பூமி!</title>
+      <link>https://trichyinsight.online/news/trichy-summer-rain-weather-update-may-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-summer-rain-weather-update-may-2026</guid>
+      <description>திருச்சியில் கொளுத்தி வந்த 105 டிகிரி வெயிலுக்கு இதமாக இன்று மாலை இடி மின்னலுடன் கூடிய பலத்த கோடை மழை பெய்து மக்களை மகிழ்ச்சியில் ஆழ்த்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 13:51:45 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777729896727-geminigeneratedimagekmlzhckmlzhckmlz-1.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>பழைய பட்டு புடவை 1 லட்சம் வரை விலை போகுமா? ஷாக் தரும் உண்மை பின்னணி!</title>
+      <link>https://trichyinsight.online/news/old-pattu-saree-resale-value-truth-trichy</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/old-pattu-saree-resale-value-truth-trichy</guid>
+      <description>பழைய பட்டு புடவைகளை லட்சக்கணக்கில் விற்க முடியுமா என்ற கேள்விக்கு விடை இதோ! திருச்சியில் ஜரிகையின் தரம் மற்றும் ரீசெல் நிலவரம் குறித்த ஒரு நேரடி அலசல்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 07:25:57 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777706743673-geminigeneratedimagepiqy3rpiqy3rpiqy.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>மே தினத்தில் லீவு விடலையா? சிக்கிய 110 நிறுவனங்கள் மீது அதிரடி ஆக்சன்!</title>
+      <link>https://trichyinsight.online/news/trichy-may-day-holiday-violation-action-against-110-companies</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-may-day-holiday-violation-action-against-110-companies</guid>
+      <description>மே தினத்தில் தொழிலாளர்களுக்கு கட்டாய விடுமுறை அளிக்காத திருச்சி மற்றும் புதுக்கோட்டை மாவட்ட 110 நிறுவனங்கள் மீது தொழிலாளர் துறை சட்டப்பூர்வ நடவடிக்கை எடுத்துள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 06:47:07 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777704390992-geminigeneratedimagegl2dd0gl2dd0gl2d-1.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>வின்ஸ்டன் சர்ச்சில் முதல் ஹிட்ச்காக் வரை: உலகையே ஆண்ட உறையூர் சுருட்டு ரகசியம்!</title>
+      <link>https://trichyinsight.online/news/trichy-urayur-cigar-history-winston-churchill-connection</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-urayur-cigar-history-winston-churchill-connection</guid>
+      <description>இரண்டாம் உலகப் போரில் பிரிட்டன் பிரதமர் சர்ச்சிலுக்குத் துணையாக இருந்த உறையூர் சுருட்டின் வியக்கவைக்கும் வரலாறும், இன்று அந்தத் தொழில் அழியும் நிலையில் உள்ள சோகமும்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Sat, 02 May 2026 04:17:40 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777695455417-geminigeneratedimagenwp097nwp097nwp0.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியின் பிரம்மாண்ட &quot;பௌ ஸ்ட்ரிங்&quot; வளைவுப் பாலம்: இறுதிக்கட்டத்தில் சந்திப்பு ரயில்வே மேம்பாலப் பணிகள்!</title>
+      <link>https://trichyinsight.online/news/trichy-junction-railway-bridge-bow-string-girder-updates</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-junction-railway-bridge-bow-string-girder-updates</guid>
+      <description>திருச்சி மக்களின் நீண்ட கால கனவான சந்திப்பு ரயில்வே மேம்பாலத்தின் இரண்டாம் கட்ட பணிகள் அசுர வேகத்தில் நடைபெற்று வருகின்றன; மே மாத இறுதியில் தண்டவாளங்களுக்கு மேல் வளைவுப் பாலம் நிலைநிறுத்தப்பட உள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Fri, 01 May 2026 19:58:59 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777665533961-geminigeneratedimage18h23v18h23v18h2.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>மத்திய பிரதேச அணையில் கோர விபத்து: திருவெறும்பூர் குடும்பமே பலி!</title>
+      <link>https://trichyinsight.online/news/madhya-pradesh-boat-accident-trichy-family-death</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/madhya-pradesh-boat-accident-trichy-family-death</guid>
+      <description>மத்திய பிரதேசம் ஜபல்பூர் பர்கி அணையில் நடந்த படகு விபத்தில் திருவெறும்பூர் நவல்பட்டு பகுதியைச் சேர்ந்த ஒரே குடும்பத்தைச் சேர்ந்தவர்கள் உயிரிழந்த சம்பவம் பெரும் சோகத்தை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Fri, 01 May 2026 18:35:01 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777660488607-geminigeneratedimagefiieklfiieklfiie.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>வியர்வை சிந்தி திருச்சி தரும் உழைப்பாளிகளுக்கு... திருச்சி இன்சைட்டின் நெகிழ்ச்சியான மே தின வாழ்த்துகள்!</title>
+      <link>https://trichyinsight.online/news/trichy-insight-may-day-special-wishes-heart-touching-story</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-insight-may-day-special-wishes-heart-touching-story</guid>
+      <description>திருச்சி மாநகரை இயங்க வைக்கும் ஒவ்வொரு உழைப்பாளிக்கும் சமர்ப்பணம். இந்த மே தினத்தில் உங்கள் உழைப்பை போற்றும் சிறப்பு தொகுப்பு.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Fri, 01 May 2026 03:58:04 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777607875170-geminigeneratedimageop3b84op3b84op3b.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியின் ‘ராயல்’ டேஸ்ட்: மாம்பழச்சாலையில் களைகட்டும் இமாம்பசந்த் விற்பனை - இப்போ என்ன விலை தெரியுமா?</title>
+      <link>https://trichyinsight.online/news/trichy-mambazha-salai-imam-pasand-mango-sales-2026-price-details</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-mambazha-salai-imam-pasand-mango-sales-2026-price-details</guid>
+      <description>திருச்சியின் அடையாளமான மாம்பழச்சாலையில் இயற்கையான முறையில் பழுக்க வைக்கப்பட்ட இமாம்பசந்த் மாம்பழங்களின் விற்பனை விறுவிறுப்பாக நடைபெற்று வருகிறது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Fri, 01 May 2026 03:26:56 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777606007426-geminigeneratedimage6mixqy6mixqy6mix.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>நள்ளிரவில் பயங்கரம்: திருச்சியில் தவெக அலுவலகத்திற்கு தீவைப்பு - மர்ம நபர்களுக்கு போலீஸ் வலைவீச்சு!</title>
+      <link>https://trichyinsight.online/news/tvk-office-set-on-fire-trichy-bettavaithalai-police-investigation</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/tvk-office-set-on-fire-trichy-bettavaithalai-police-investigation</guid>
+      <description>திருச்சி பெட்டவாய்த்தலை அருகே தமிழக வெற்றி கழகத்தின் விவசாய அணி அலுவலகம் நள்ளிரவில் மர்ம நபர்களால் தீயிட்டு கொளுத்தப்பட்ட சம்பவம் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Fri, 01 May 2026 03:16:14 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777605365274-geminigeneratedimagetr2e6str2e6str2e.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>பாட்டியை கொன்ற சரித்திர பதிவேடு குற்றவாளி: திருச்சி நீதிமன்றத்தின் அதிரடி தீர்ப்பு!</title>
+      <link>https://trichyinsight.online/news/trichy-thuraiyur-grandson-murder-grandmother-life-imprisonment-court-verdict</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-thuraiyur-grandson-murder-grandmother-life-imprisonment-court-verdict</guid>
+      <description>பணத்திற்காக பாட்டியை கொடூரமாக கொலை செய்த துறையூர் முரளிராஜாவிற்கு ஆயுள் தண்டனை விதித்து திருச்சி நீதிமன்றம் இன்று அதிரடி தீர்ப்பு வழங்கியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 15:42:14 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777563722654-geminigeneratedimagepiufl6piufl6piuf.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>காவேரி பாலத்தில் இனி விபத்துகளுக்கு முற்றுப்புள்ளி! ஆரஞ்சு ஸ்டிக்ஸ் அதிரடி!</title>
+      <link>https://trichyinsight.online/news/trichy-cauvery-bridge-traffic-safety-orange-sticks-installation</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-cauvery-bridge-traffic-safety-orange-sticks-installation</guid>
+      <description>திருச்சி காவேரி பாலத்தில் அடிக்கடி நடக்கும் விபத்துகளை தடுக்க போக்குவரத்து போலீசார் பாலத்தின் நடுவே ஆரஞ்சு நிற தடுப்பு ஸ்டிக்குகளை பொருத்தியுள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 11:42:11 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777549323594-geminigeneratedimagecy90yocy90yocy90.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் மணல் கடத்தல் வேட்டை: ஓலையூர் அருகே 3 யூனிட் மணலுடன் லாரி பறிமுதல்!</title>
+      <link>https://trichyinsight.online/news/trichy-olaiyur-illegal-sand-smuggling-lorry-seized-manikandam-police</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-olaiyur-illegal-sand-smuggling-lorry-seized-manikandam-police</guid>
+      <description>திருச்சி ஓலையூர் பகுதியில் அனுமதி இன்றி மணல் கடத்தி வந்த லாரியை அதிகாரிகள் பறிமுதல் செய்துள்ளனர். தப்பியோடிய டிரைவரை போலீசார் தேடி வருகின்றனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 11:32:19 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777548732714-geminigeneratedimageu64kniu64kniu64k.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>ஸ்கூல், காலேஜ் கிட்ட புகையிலை வேட்டை: திருச்சியில் 3 பேர் அதிரடி கைது!</title>
+      <link>https://trichyinsight.online/news/trichy-police-raid-tobacco-seized-near-schools-colleges-three-arrested</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-police-raid-tobacco-seized-near-schools-colleges-three-arrested</guid>
+      <description>திருச்சி மாவட்டம் முழுவதும் கல்வி நிறுவனங்களுக்கு அருகே தடை செய்யப்பட்ட புகையிலை பொருட்களை விற்ற 3 பேரை போலீசார் கைது செய்து, பல லட்சம் மதிப்புள்ள பொருட்களை பறிமுதல் செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 10:16:25 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777544171137-geminigeneratedimagebtb8m7btb8m7btb8.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் விஜய்க்கு செக்? 1% இழுபறியில் திக் திக் நிமிடங்கள் - ஷாக் கொடுத்த சர்வே!</title>
+      <link>https://trichyinsight.online/news/trichy-east-election-survey-tvk-vijay-vs-dmk-inigo-irudayaraj</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-east-election-survey-tvk-vijay-vs-dmk-inigo-irudayaraj</guid>
+      <description>திருச்சி கிழக்கு தொகுதியில் திமுக - தவெக இடையே வெறும் 1 சதவீத வாக்கு வித்தியாசம் மட்டுமே இருப்பதாக மின்னம்பலம் சர்வே தெரிவித்துள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 08:47:00 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777538741896-geminigeneratedimagea11ct4a11ct4a11c.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>ஸ்ரீரங்கத்தில் நள்ளிரவு பரபரப்பு! வீட்டின் மீது பெட்ரோல் குண்டு வீச்சு - 2 வாலிபர்கள் அதிரடி கைது!</title>
+      <link>https://trichyinsight.online/news/srirangam-petrol-bomb-attack-two-arrested-panchakarai-road</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/srirangam-petrol-bomb-attack-two-arrested-panchakarai-road</guid>
+      <description>திருச்சி ஸ்ரீரங்கம் அருகே சத்தமாகப் பேசுவதைத் தட்டிக்கேட்ட இளைஞரின் வீட்டின் மீது பெட்ரோல் குண்டுகளை வீசிய இரண்டு பேரை போலீசார் அதிரடியாகக் கைது செய்தனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 05:03:31 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777525398737-geminigeneratedimagetsddzotsddzotsdd.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>கத்திமுனையில் வழிப்பறி! திருச்சியில் சிவகங்கை இளைஞரை மிரட்டிய இருவர் அதிரடி கைது!</title>
+      <link>https://trichyinsight.online/news/trichy-knife-point-robbery-two-arrested-ariyamangalam</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-knife-point-robbery-two-arrested-ariyamangalam</guid>
+      <description>திருச்சியில் கத்தியைக் காட்டி மிரட்டி வாலிபரிடம் பணம் பறித்த இருவரை அரியமங்கலம் போலீசார் அதிரடியாகக் கைது செய்து சிறையில் அடைத்தனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Thu, 30 Apr 2026 04:56:34 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777524987316-geminigeneratedimageneaugzneaugzneau.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>ஷாக் நியூஸ்! திருச்சியில் 120 ரூபாய்க்கு 30 முட்டையா? பிளாஸ்டிக் முட்டை வதந்தியும் உண்மையும்!</title>
+      <link>https://trichyinsight.online/news/trichy-egg-price-drop-120-rupees-plastic-egg-fact-check</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-egg-price-drop-120-rupees-plastic-egg-fact-check</guid>
+      <description>திருச்சியில் 120 ரூபாய்க்கு ஒரு டிரே முட்டை விற்கப்படுவது ஏன்? பிளாஸ்டிக் முட்டை எனத் தாக்கப்பட்ட வியாபாரிகள் மற்றும் அதிகாரிகளின் விளக்கம்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 18:20:15 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777486803337-geminigeneratedimage3zn2qz3zn2qz3zn2.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் நாட்டு வெடிகுண்டு வீசிய ரவுடி - அதிரடியாக பாய்ந்தது குண்டர் சட்டம்!</title>
+      <link>https://trichyinsight.online/news/trichy-gandhi-market-country-bomb-case-goondas-act-arrest</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-gandhi-market-country-bomb-case-goondas-act-arrest</guid>
+      <description>திருச்சி காந்தி மார்க்கெட் பகுதியில் முன்விரோதம் காரணமாக நாட்டு வெடிகுண்டு வீசி கொலை செய்ய முயன்ற ரவுடி சமீ் அகமது மீது குண்டர் தடுப்புச் சட்டம் பாய்ந்தது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 16:49:33 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777481365012-img3056.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>சார்ஜ் போட்டபோது வெடித்த எலக்ட்ரிக் ஸ்கூட்டர்: திருச்சி நீதிமன்றம் அதிரடி தீர்ப்பு!</title>
+      <link>https://trichyinsight.online/news/trichy-consumer-court-order-electric-scooter-blast-compensation</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-consumer-court-order-electric-scooter-blast-compensation</guid>
+      <description>திருச்சியில் சார்ஜ் போட்டபோது வெடித்து சிதறிய எலக்ட்ரிக் ஸ்கூட்டருக்கு ஒரு லட்சம் ரூபாய் இழப்பீடு வழங்க நுகர்வோர் நீதிமன்றம் அதிரடியாக உத்தரவிட்டுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 16:24:44 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777479879302-geminigeneratedimageufa72wufa72wufa7.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>FIR போட 1,500 லஞ்சம்: திருச்சி ஸ்பெஷல் எஸ்ஐ-க்கு 2 வருஷம் ஜெயில் - அதிரடி தீர்ப்பு!</title>
+      <link>https://trichyinsight.online/news/trichy-special-si-muthukumar-sentenced-for-bribery-fir-case</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-special-si-muthukumar-sentenced-for-bribery-fir-case</guid>
+      <description>திருட்டு புகார் மீது FIR போட 1,500 ரூபாய் லஞ்சம் வாங்கிய திருச்சி கோட்டை காவல் நிலைய சிறப்பு உதவி ஆய்வாளருக்கு 2 ஆண்டு சிறை தண்டனை விதித்து நீதிமன்றம் தீர்ப்பளித்துள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 16:06:35 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777478784634-geminigeneratedimage3brq9p3brq9p3brq.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>காதலியின் தந்தைக்கு கட்டை அடி: திருச்சியில் வாலிபர் அதிரடி கைது!</title>
+      <link>https://trichyinsight.online/news/trichy-youth-arrested-for-attacking-girlfriends-father</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-youth-arrested-for-attacking-girlfriends-father</guid>
+      <description>திருச்சியில் காதலுக்கு எதிர்ப்பு தெரிவித்த காதலியின் தந்தையை கட்டையால் தாக்கிய வாலிபரை பாலக்கரை போலீசார் அதிரடியாக கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 15:23:24 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777476194633-geminigeneratedimageptkk31ptkk31ptkk.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சி சென்ட்ரல் டூ வெஸ்ட்ரி ஸ்கூல் ரோடு: தரைக்கடைகளை தட்டித்தூக்கிய மாநகராட்சி - பின்னணி இதோ!</title>
+      <link>https://trichyinsight.online/news/trichy-central-bus-stand-to-vestry-roadside-encroachment-removal</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-central-bus-stand-to-vestry-roadside-encroachment-removal</guid>
+      <description>திருச்சி சென்ட்ரல் பஸ் ஸ்டாண்ட் முதல் வெஸ்ட்ரி பள்ளி வரையிலான சாலையில் போக்குவரத்துக்கு இடையூறாக இருந்த தரைக்கடைகள் அதிரடியாக அகற்றப்பட்டுள்ளன.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 15:18:27 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777475900895-geminigeneratedimager76ee6r76ee6r76e.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் 105 டிகிரி வெயில் கொடுமை: GH-இல் குளு குளு ஏசி வார்டு தயார்!</title>
+      <link>https://trichyinsight.online/news/trichy-gh-special-ac-ward-for-heat-wave-treatment</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-gh-special-ac-ward-for-heat-wave-treatment</guid>
+      <description>திருச்சியில் வெயில் சதம் அடித்து வரும் நிலையில், வெப்ப பாதிப்புகளுக்காக திருச்சி அரசு மருத்துவமனையில் பிரத்யேக ஏசி வார்டு திறக்கப்பட்டுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 15:08:45 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777475320355-geminigeneratedimagessdc2ossdc2ossdc.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் கஞ்சா கடத்தல்: ஒடிசா இளைஞர் கைது - 25 கிலோ கஞ்சா பறிமுதல்!</title>
+      <link>https://trichyinsight.online/news/trichy-railway-police-arrest-odisha-youth-ganja-smuggling</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-railway-police-arrest-odisha-youth-ganja-smuggling</guid>
+      <description>திருச்சி ரயில் நிலையத்தில் 25 கிலோ கஞ்சா கடத்தி வந்த ஒடிசா மாநில வாலிபரை ரயில்வே போலீசார் அதிரடியாக கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 14:41:07 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777473658415-geminigeneratedimagef8wefcf8wefcf8we.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>வெடித்து சிதறிய எலக்ட்ரிக் ஸ்கூட்டர்: கம்பெனிக்கு 1 லட்சம் அபராதம்!</title>
+      <link>https://trichyinsight.online/news/trichy-consumer-court-fines-ev-company-one-lakh</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-consumer-court-fines-ev-company-one-lakh</guid>
+      <description>திருச்சியில் சார்ஜ் போடும்போது வெடித்து சிதறிய எலக்ட்ரிக் ஸ்கூட்டருக்கு உரிய இழப்பீடு வழங்காத நிறுவனத்திற்கு ஒரு லட்சம் ரூபாய் அபராதம் விதித்து நுகர்வோர் நீதிமன்றம் அதிரடி தீர்ப்பு வழங்கியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 14:34:24 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777473254903-geminigeneratedimagei7au42i7au42i7au.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் பயங்கரம்: வெளியூர் வாலிபரை சூழ்ந்து தாக்கிய கும்பல் - 4 பேர் அதிரடி கைது!</title>
+      <link>https://trichyinsight.online/news/trichy-youth-attack-four-arrested-tharanallur</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-youth-attack-four-arrested-tharanallur</guid>
+      <description>திருச்சியில் உறவினர் வீட்டிற்கு வந்த ராமநாதபுரம் வாலிபரை தாராநல்லூர் பகுதியில் வைத்து தாக்கிய 4 பேரை காந்தி மார்க்கெட் போலீசார் கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 13:44:40 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777470273529-geminigeneratedimageg9rx4ng9rx4ng9rx.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>தொட்டியம் அருகே துணிச்சலாக நடக்கும் மணல் கொள்ளை - கொதித்தெழுந்த லாரி உரிமையாளர்கள்!</title>
+      <link>https://trichyinsight.online/news/trichy-thottiyam-cauvery-sand-smuggling-lorry-owners-protest-news</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-thottiyam-cauvery-sand-smuggling-lorry-owners-protest-news</guid>
+      <description>திருச்சி தொட்டியம் அருகே காவிரி ஆற்றில் சட்டவிரோதமாக மணல் அள்ளப்படுவதை கண்டித்து லாரி உரிமையாளர்கள் போராட்ட அறிவிப்பை வெளியிட்டுள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 07:44:26 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777448653931-geminigeneratedimage3o4wpe3o4wpe3o4w-1.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>முசிறி அருகே கோர விபத்து: அந்தரத்தில் பறந்து வயலில் விழுந்த கார் - பதைபதைக்க வைக்கும் காட்சிகள்!</title>
+      <link>https://trichyinsight.online/news/musiri-car-accident-truck-collision-trichy-news</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/musiri-car-accident-truck-collision-trichy-news</guid>
+      <description>திருச்சி மாவட்டம் முசிறி அருகே லாரி மீது கார் மோதி விபத்துக்குள்ளானதில், கார் தூக்கி வீசப்பட்டு வயலில் விழுந்தது. இந்த விபத்து அப்பகுதியில் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Wed, 29 Apr 2026 05:41:25 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777441243980-geminigeneratedimagelquk78lquk78lquk.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருவானைக்காவலில் கோலாகலம்! 63 நாயன்மார்கள் திருவீதி உலா: சிவனடியார்கள் பரவசம்!</title>
+      <link>https://trichyinsight.online/news/trichy-thiruvaanaikovil-63-nayanmars-vithi-ula-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-thiruvaanaikovil-63-nayanmars-vithi-ula-2026</guid>
+      <description>திருச்சி திருவானைக்கோவிலில் பன்னிரு திருமுறை வார வழிபாட்டு கழகத்தின் 57வது ஆண்டு விழாவை முன்னிட்டு 63 நாயன்மார்களின் வீதி உலா கோலாகலமாக நடைபெற்றது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 15:23:43 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777389816718-geminigeneratedimage38ymm038ymm038ym.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியிலிருந்து ஹஜ் பயணம் செல்லும் 279 பேர்! உணர்ச்சிப்பூர்வமான வழியனுப்பு விழா!</title>
+      <link>https://trichyinsight.online/news/trichy-haj-pilgrimage-departure-event-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-haj-pilgrimage-departure-event-2026</guid>
+      <description>திருச்சி மாவட்டத்திலிருந்து ஹஜ் புனித பயணம் மேற்கொள்ளும் 279 பயணிகளுக்கு முஸ்லிம் இலக்கிய மன்றம் சார்பில் உற்சாகமான வழியனுப்பு விழா நடைபெற்றது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 15:12:27 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777389135304-geminigeneratedimagetpwfg9tpwfg9tpwf.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சியில் பரபரப்பு! 156 பயணிகளுடன் துபாய் கிளம்பிய ஏர் இந்தியா விமானம் அவசர தரையிறக்கம்!</title>
+      <link>https://trichyinsight.online/news/trichy-airport-air-india-express-dubai-flight-technical-snag-emergency-landing</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-airport-air-india-express-dubai-flight-technical-snag-emergency-landing</guid>
+      <description>திருச்சியில் இருந்து துபாய் நோக்கி 156 பயணிகளுடன் புறப்பட்ட ஏர் இந்தியா எக்ஸ்பிரஸ் விமானம், தொழில்நுட்ப கோளாறு காரணமாக நடுவானில் இருந்து மீண்டும் திருச்சி விமான நிலையத்திற்கே திரும்பியது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 15:06:17 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777388763759-geminigeneratedimagetbheuctbheuctbhe.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சி காந்தி மார்க்கெட் அதிர்ச்சி: தக்காளி விலை திடீர் ஜம்ப்.. கிலோ ரூ.50-ஐ தொட்டது!</title>
+      <link>https://trichyinsight.online/news/trichy-gandhi-market-tomato-price-hike-april-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-gandhi-market-tomato-price-hike-april-2026</guid>
+      <description>வெயிலின் கொடுமை மற்றும் வரத்து குறைவு காரணமாக திருச்சி காந்தி மார்க்கெட்டில் தக்காளி விலை கிலோ ரூ.50 வரை உயர்ந்துள்ளதால் பொதுமக்கள் கவலையடைந்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 14:56:05 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777388127970-geminigeneratedimage9b50co9b50co9b50.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>வைரல் &apos;புல்லிங்கோ&apos; கும்பலுக்கு கம்பி எண்ண வைத்த உறையூர் போலீஸ்: கஞ்சா போதை மோதல் பின்னணி!</title>
+      <link>https://trichyinsight.online/news/trichy-puthur-ganja-clash-pullingo-boys-arrested-urayur-police</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-puthur-ganja-clash-pullingo-boys-arrested-urayur-police</guid>
+      <description>திருச்சி புத்தூர் பகுதியில் கஞ்சா போதையில் நடுரோட்டில் பயங்கரமாக மோதிக்கொண்ட &apos;புல்லிங்கோ&apos; வாலிபர்களை சிசிடிவி ஆதாரத்துடன் உறையூர் போலீசார் கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 14:43:52 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777387416962-geminigeneratedimagez2ouc3z2ouc3z2ou.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>மணப்பாறை ஷாக்: பைக்கில் சென்ற தந்தை - மகனை கத்தியால் தாக்கிய ரவுடி கைது!</title>
+      <link>https://trichyinsight.online/news/manapparai-father-son-attacked-knifepoint-vijayabaskar-arrested</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/manapparai-father-son-attacked-knifepoint-vijayabaskar-arrested</guid>
+      <description>மணப்பாறை சொக்கலிங்கபுரம் அருகே இருசக்கர வாகனத்தில் சென்ற தந்தை மற்றும் மகனை கத்தியால் தாக்கி மிரட்டிய விஜயபாஸ்கர் என்பவரை மணப்பாறை போலீசார் கைது செய்துள்ளனர்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 14:31:28 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777386679774-geminigeneratedimage5crpw45crpw45crp.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>38 மாவட்டங்களுக்கும் அஞ்சல் வாக்குகள் பிரிப்பு: திருச்சியில் தேர்தல் அதிகாரிகள் அதிரடி ஆய்வு!</title>
+      <link>https://trichyinsight.online/news/trichy-postal-ballot-segregation-collector-inspection-election-2026</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-postal-ballot-segregation-collector-inspection-election-2026</guid>
+      <description>தமிழகத்தின் 38 மாவட்டங்களைச் சேர்ந்த அஞ்சல் வாக்குகளைப் பிரித்து அந்தந்த மாவட்டங்களுக்கு அனுப்பும் பணி திருச்சியில் விறுவிறுப்பாக நடைபெற்று வருகிறது.</description>
+      <category>அரசியல்</category>
+      <pubDate>Tue, 28 Apr 2026 14:22:58 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777386141696-geminigeneratedimage5abxp85abxp85abx.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>திருச்சி போலீஸ் வாட்ஸ்அப் குரூப்பில் அவதூறு வீடியோ: எஸ்எஸ்ஐ சஸ்பெண்ட் - கமிஷனர் காமினி அதிரடி!</title>
+      <link>https://trichyinsight.online/news/trichy-gandhi-market-ssi-suspended-obscene-video-whatsapp</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-gandhi-market-ssi-suspended-obscene-video-whatsapp</guid>
+      <description>தேர்தல் பாதுகாப்பு வாட்ஸ்அப் குழுவில் அவதூறான வீடியோவை பகிர்ந்த காந்தி மார்க்கெட் எஸ்எஸ்ஐ செந்தாமரை கண்ணனை பணியிடை நீக்கம் செய்து மாநகர காவல் ஆணையர் உத்தரவிட்டுள்ளார்.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 12:02:22 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777377737253-geminigeneratedimagevurp1zvurp1zvurp.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>ரூ.500 லஞ்சம் வாங்கிய பெண் VAO-விற்கு 2 ஆண்டு ஜெயில்: திருச்சி கோர்ட் அதிரடி தீர்ப்பு!</title>
+      <link>https://trichyinsight.online/news/tricy-lalgudi-vao-radha-bribery-case-judgment</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/tricy-lalgudi-vao-radha-bribery-case-judgment</guid>
+      <description>லால்குடி அருகே வாரிசு சான்றிதழ் வழங்க 500 ரூபாய் லஞ்சம் வாங்கிய பெண் கிராம நிர்வாக அலுவலருக்கு 2 ஆண்டுகள் சிறை தண்டனை விதித்து திருச்சி நீதிமன்றம் தீர்ப்பளித்துள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 11:54:18 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777377250959-geminigeneratedimagednlknfdnlknfdnlk.png" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
+      <title>வேலைக்கு சென்ற நேரத்தில் கைவரிசை: திருச்சியில் வீட்டின் பூட்டை உடைத்து திருடிய வாலிபர்கள் சிக்கினர்!</title>
+      <link>https://trichyinsight.online/news/trichy-subramaniapuram-house-burglary-two-youths-arrested</link>
+      <guid isPermaLink="true">https://trichyinsight.online/news/trichy-subramaniapuram-house-burglary-two-youths-arrested</guid>
+      <description>திருச்சியில் பட்டப்பகலில் வீட்டின் பூட்டை உடைத்து நகைகளை திருடிய இரண்டு வாலிபர்களை, உரிமையாளர்களே துரத்திப் பிடித்து போலீசில் ஒப்படைத்த சம்பவம் பரபரப்பை ஏற்படுத்தியுள்ளது.</description>
+      <category>திருச்சி செய்திகள்</category>
+      <pubDate>Tue, 28 Apr 2026 11:49:36 GMT</pubDate>
+      <enclosure url="https://esqnvhwydzgbwhkuhvdp.supabase.co/storage/v1/object/public/news-media/ecb3ac7f-2518-4354-af83-10d1a26ec42c/1777376967800-geminigeneratedimagelvc8oflvc8oflvc8.png" type="image/jpeg" length="0"/>
+    </item>
+  </channel>
+</rss>

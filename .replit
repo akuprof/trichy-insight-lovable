@@ -1,0 +1,60 @@
+modules = ["nodejs-24", "postgresql-16", "python-3.11"]
+
+[[artifacts]]
+id = "artifacts/api-server"
+
+[[artifacts]]
+id = "artifacts/mockup-sandbox"
+
+[deployment]
+router = "application"
+deploymentTarget = "gce"
+
+[deployment.postBuild]
+args = ["pnpm", "store", "prune"]
+env = { "CI" = "true" }
+
+[workflows]
+runButton = "Project"
+
+[agent]
+stack = "PNPM_WORKSPACE"
+expertMode = true
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+FACEBOOK_APP_ID = "4da1a82c2549399bc7b6b6abb094aec9"
+gemini_api = "AIzaSyDlJEp43pcEyAoE2UtbCXDRQDGB-is0w6I"
+VITE_SUPABASE_URL = "https://esqnvhwydzgbwhkuhvdp.supabase.co"
+VITE_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_PgBwO7qeSZmB-XKn2SrvBA_GlclYAl0"
+YOUTUBE_CLIENT_ID = "590106134730-jjasl97onb5cp63s48vksicf2au0vbkl.apps.googleusercontent.com"
+VAPID_PUBLIC_KEY = "BBQqHJyuJ3agFgEKGfIygdpBSLGhWuPOZvm4oInyRDha2YRng565iy4R_QEiJ38tyrKO4c-UPSQFscKOp3H12Hs"
+VAPID_PRIVATE_KEY = "IkwMtRbSpbUQyUk0YPi617brzHO0ML9WPoiCHXGg19o"
+
+[nix]
+channel = "stable-25_05"
+
+[[ports]]
+localPort = 5173
+externalPort = 80
+
+[[ports]]
+localPort = 5174
+externalPort = 3000
+
+[[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 8081
+externalPort = 8081
+
+[[ports]]
+localPort = 8082
+externalPort = 3001

@@ -1,0 +1,51 @@
+Role: You are an expert Full-Stack Developer specializing in Next.js, Node.js, and Search Engine Optimization (SEO).
+
+Task: Upgrade my existing CMS application to a "Powerful Content Website" by integrating the following 12 features. Ensure the architecture is scalable, high-performance, and follows Google's best practices.
+
+1. Google News & Discover Optimization
+
+Generate a valid news-sitemap.xml with <news:news> tags.
+
+Implement Schema.org (NewsArticle and BlogPosting) with proper datePublished and publisher info.
+
+Ensure high-quality featured images (minimum 1200px wide) for Google Discover eligibility.
+
+2. Google Web Stories & Top Stories
+
+Integrate a module to create AMP-based Web Stories.
+
+Optimize for "Top Stories" by ensuring lightning-fast LCP (Largest Contentful Paint) and using AMP or highly optimized HTML.
+
+3. Instant Indexing & Technical SEO
+
+Implement the Google Indexing API to automatically notify Google when a new post is published or updated.
+
+Add Advanced SEO features: Dynamic Meta Tags, Canonical URLs, Open Graph (OG) tags, and JSON-LD structured data.
+
+4. Feeds & Sitemap
+
+Auto-generate dynamic sitemap.xml, rss.xml, and atom.xml feeds whenever content is updated.
+
+5. User Engagement & Retention
+
+Push Notifications: Integrate Firebase Cloud Messaging (FCM) or Web Push API for real-time browser alerts.
+
+E-mail Marketing: Create a subscription system and integrate with an API (like Mailchimp or Resend) to send automated newsletters.
+
+6. PWA & Frontend Excellence
+
+PWA App: Configure a manifest.json and Service Workers for offline support and "Add to Home Screen" functionality.
+
+Full Responsive: Ensure 100% mobile-first design using Tailwind CSS with perfect scores on Lighthouse.
+
+7. Interactive Elements
+
+Online Tool: Create a modular section to embed utility tools (e.g., calculators or converters) within articles to increase "time on page."
+
+Technical Stack Preference:
+
+Frontend: Next.js (App Router) for SSR/ISR.
+
+Database/Auth: Supabase.
+
+Backend: Node.js for heavy automation tasks.

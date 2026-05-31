@@ -1,0 +1,7 @@
+Response,Total requests ratio
+OK (200),0.9798
+DNS error,0.0063
+Page timeout,0.0063
+Moved permanently (301),0.0032
+Not found (404),0.0025
+Page could not be reached,0.0019

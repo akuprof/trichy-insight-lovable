@@ -1,0 +1,8 @@
+File type,Total requests ratio
+HTML,0.8375
+JavaScript,0.0898
+CSS,0.0442
+Image,0.0070
+Other file type,0.0032
+JSON,0.0013
+Unknown (failed requests),0.0171

@@ -1,0 +1,157 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<url>
+<loc>https://trichyinsight.online/news/tvk-candidate-uses-vijay-dummy-for-campaign-trichy</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T10:05:03.689Z</news:publication_date>
+<news:title>பிரச்சாரத்துக்கு கூடவா 'டூப்'? விஜயை பொம்மையாக்கி திருச்சி வேட்பாளர் செய்த கூத்து!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-heavy-rain-banana-crops-damaged-compensation-request</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T07:57:42.868Z</news:publication_date>
+<news:title>திருச்சி விவசாயிகளுக்கு பேரிடி: சூறைக்காற்றில் சாய்ந்த 1500 ஏக்கர் வாழை - கண்ணீரில் விவசாயிகள்!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-perfume-factory-demand-flower-farmers-issue-update</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T06:39:04.749Z</news:publication_date>
+<news:title>திருச்சி விவசாயிகளின் கானல் நீர் கனவு: வாசனைத் திரவிய தொழிற்சாலை வருமா? வராதா?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-rto-offices-bomb-threat-inbanidhi-threat-email-full-details</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T06:21:51.407Z</news:publication_date>
+<news:title>திருச்சி RTO அலுவலகங்களுக்கு வெடிகுண்டு மிரட்டல்: இன்பநிதி பெயரில் வந்த மெயில் - பதறிய அதிகாரிகள்!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-woraiyur-konakarai-stray-dog-menace-systemic-failure</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T05:38:49.566Z</news:publication_date>
+<news:title>உறையூர் ஒரு ‘மரண பீதி’ மண்டலம்: ரத்தக் களறியாகும் வீதிகள்! கோணக்கரை சாலையோர 'டம்ப்பிங்' - மாநகராட்சியின் மெத்தனத்தால் ஆபத்து!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-5-mins-online-ganja-kit-delivery-alert-police-action</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T05:12:38.901Z</news:publication_date>
+<news:title>5 நிமிஷத்துல 'கஞ்சா கிட்' வீட்டுக்கே டெலிவரி! ஆன்லைன் ஆப்-களின் பகீர் ஆட்டம் - திருச்சி போலிஸ் கவனிக்குமா?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/-5000-5000-25000-cash-for-votes-lalgudi</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-07T00:23:34.021Z</news:publication_date>
+<news:title>லால்குடியில் ரகசிய 'ரேட் கார்டு': திமுக₹5000, தவெக ₹5000; அதிமுக ₹25,000? அதிரும் தேர்தல் களம்!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/lalgudi-admk-candidate-leema-rose-money-ego-controversy</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T06:37:45.831Z</news:publication_date>
+<news:title>லால்குடியில் லீமா ரோஸ் 'பணத் திமிர்' ஆட்டம்: சீனியர்களை மதிக்காத "பவர்" - அதிருப்தியில் ரத்தத்தின் ரத்தங்கள்!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-east-admk-candidate-rajasekaran-it-raid-election-2026</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T06:28:14.476Z</news:publication_date>
+<news:title>அதிமுக வேட்பாளர் வீட்டில் வருமான வரித்துறை சோதனை: திருச்சி கிழக்கில் பரபரப்பு - விஜய்க்கு சாதகமாகுமா?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/tvk-vijay-trichy-east-election-campaign-missing-cadres</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T06:18:41.375Z</news:publication_date>
+<news:title>திருச்சி கிழக்கில் விஜய் போட்டி: ஓட்டு கேட்க தயங்கும் தவெகவினர் – என்ன செய்கிறார் புஸ்ஸி ஆனந்த்?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-ramji-nagar-ganja-sale-arrest-women-smugglers</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T06:07:23.162Z</news:publication_date>
+<news:title>திருச்சியில் கஞ்சா விற்பனை: 77 வயது பாட்டி உட்பட 2 பெண்கள் கைது - போலீஸார் அதிரடி நடவடிக்கை!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/thuvakudi-rowdy-santhakumar-goondas-act-arrest-trichy-police</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T05:52:48.494Z</news:publication_date>
+<news:title>துவாக்குடியில் அட்டகாசம்: பணம் கேட்டு மிரட்டிய ரௌடிக்கு சிறையில் 'செக்' - குண்டர் சட்டத்தில் அதிரடி கைது!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/trichy-government-hospital-missing-woman-divya-police-investigation</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T05:51:43.956Z</news:publication_date>
+<news:title>திருச்சி அரசு மருத்துவமனையில் அதிர்ச்சி: சிகிச்சை பெற்று வந்த பெண் மாயம் - கணவர் கண்ணீர் புகார்!</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://trichyinsight.online/news/samayapuram-temple-incidents-devotees-divine-message</loc>
+<news:news>
+<news:publication>
+<news:name>Trichy Insight</news:name>
+<news:language>ta</news:language>
+</news:publication>
+<news:publication_date>2026-04-06T00:11:05.734Z</news:publication_date>
+<news:title>சமயபுரத்தில் அடுத்தடுத்து அதிரவைக்கும் சம்பவங்கள்: மாரியாத்தா ஏதோ செய்தி சொல்ல வராங்களா? பக்தர்கள் கலக்கம்!</news:title>
+</news:news>
+</url>
+</urlset>

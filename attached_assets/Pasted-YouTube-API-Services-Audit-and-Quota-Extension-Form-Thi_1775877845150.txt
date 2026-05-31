@@ -1,0 +1,227 @@
+YouTube API Services - Audit and Quota Extension Form
+This form will ask for information about:
+
+(i) your business,
+
+(ii) your API Client, and
+
+(iii) your API Client's access to and usage of YouTube API Services (current and proposed use, as applicable)
+
+We will use the information that you provide in accordance with our Privacy Policy (https://policies.google.com/privacy?hl=en-gb)
+
+If you are looking for support or quota increments for Reporting and Content ID APIs, please contact your YouTube Partner Manager
+
+If you have been audited in the past 12 months and have been marked compliant by the YouTube API Services team, you can apply for an additional quota extension using this form. If YouTube denies the application for an additional quota extension, you can file an appeal by using this form.
+
+If you, or any party operating your API Client(s) on your behalf, experience a change of control (for example, through a stock purchase or sale, merger or other form of corporate transaction), please fill in this form.
+
+Am I filling in the correct form?
+
+Continue to fill in this form if: 
+
+You are requesting additional API quota for your API Client or a general compliance audit for your API Client.
+You are completing a periodic audit.
+Fill in a different form in these cases:
+
+If you have been audited in the past 12 months and have been marked compliant by the YouTube API Services team, you can apply for an additional quota extension using this form.
+If YouTube denies the application for an additional quota extension, you can file an appeal by using this form.
+If you, or any party operating your API Client(s) on your behalf, experience a change of control (for example, through a stock purchase or sale, merger or other form of corporate transaction), please fill in this form.
+* Required field
+
+Reason for completing this form? *
+
+I am completing a compliance audit or requesting additional API quota
+
+I have been selected for a periodic audit
+General information
+About your organisation as it relates to YouTube
+Your full legal name *
+Akbar ali sirajudeen
+Your organisation's name *
+Trichy Insight
+Your organisation's website *
+trichyinsight.online
+e.g. https://www.google.com
+Your organisation's address *
+Tthh
+Organisation contact email address *
+meenatchisundaramananthan@gmail.com
+Actively monitored email address for service announcements or contacts for further information
+Describe your organisation's work as it relates to YouTube *
+ local news channel publishing daily Tamil news video shorts
+Google representative email address
+meenatchisundaramananthan@gmail.com
+If you have a working relationship with a Google employee, enter their contact email here
+Content Owner ID (if available)
+API Client information
+An 'API Client' is your website or software application that accesses or uses YouTube API Services.
+
+Have you undergone an audit since June 2019? *
+
+Yes
+
+No
+Is there any way in which your client's use of the YouTube API has changed since the last audit? *
+
+Yes
+
+No
+Please list all of your API Client(s) *
+Name of your app or website (please enter comma-separated values if there are multiple API Clients)
+Please list all the project numbers used for each of your API Client(s) *
+The project number is a series of digits that can be found alongside the Project ID in your Google Cloud Console. Please separate with commas the project numbers without additional spaces.
+Is this a publicly or privately available API Client? *
+
+Publicly accessible
+
+Internal use only
+ Please provide details on how API Client accesses the YouTube Data API
+Where can we find each API Client(s)? *
+E.g. Links to API Client website, Play Store link, Apple store link, Chrome Web link, YouTube channel link, etc. If this question is not applicable, please explain.
+If there is a login required to access the API Client, please provide a demo account and instructions on how to access the API Client
+Please include similar data and interface as if a user was using the account
+Does your API Client commercialise YouTube data? *
+For example, through sales, ads, paid subscriptions, one-time payments or other means of monetisation
+
+Yes
+
+No
+Choose the option that best resembles your API Client's use case *
+
+YouTube analytics
+
+Social listening
+
+YouTube video uploads
+
+Video streaming site/app
+
+Live streaming tools
+
+Research
+
+Creator tools
+
+Other
+Specify all YouTube API Services used by this API Client *
+
+Data API
+
+Analytics API
+
+Reporting API
+
+Content ID API
+
+Embeds
+
+Live streaming API
+Select the primary audience for your API Client *
+
+Creator
+
+Viewers
+
+Advertisers
+
+Enterprises
+
+Strictly internal use only
+Approximately how many users use your API Client? *
+Explain how your API Client is used by your users *
+Does your API Client use multiple projects to access YouTube APIs? *
+
+Yes
+
+No
+Does this API Client create, access or use any metrics derived from YouTube data? *
+
+Yes
+
+No
+Does this API Client display data from, or provide features or services across, multiple platforms (e.g. Facebook, Twitter, etc.)? *
+For example, does this API Client display data obtained from YouTube beside or in conjunction with data from other sources?
+
+Yes
+
+No
+Do you create/provide any type of reports using YouTube API data? *
+
+Yes
+
+No
+How long do you store YouTube API data? *
+
+>12 months
+
+3–12 months
+
+30–90 days
+
+1–4 weeks
+
+1–7 days
+
+<24 hours
+How often do you refresh YouTube API data? *
+
+24 hours
+
+1 week
+
+1 month
+
+1 year
+
+Never
+Does this API Client allow users to authenticate with their Google credentials? *
+
+Yes
+
+No
+Send documents (e.g. design documents, etc.) relating to your implementation, access, integration and use of YouTube API Services by each of your API Clients/If the API Client is not accessible publicly, please upload a detailed screencast of each YouTube API service functionality and YouTube data, content and information as displayed on, or integrated into, this API Client. *
+No files chosen
+
+Choose files
+Note: Please upload one file smaller than 10 MB. Multiple file uploads and file size greater than 10 MB will result in an error during submission
+Quota request form
+Only fill in and submit this section if you are nearing your allocated quota limit
+Which API Client are you requesting a quota increase for? *
+Name of your API Client
+What API project number are you requesting increased quota for? *
+Enter your project number as shown on Google Developer Console
+Which YouTube API Service(s) are you requesting a quota increase for? *
+
+Data API
+How much 'Additional quota' are you requesting? *
+'Additional quota' = 'Total quota needed' - 'Current allocated quota'
+Justification for requesting additional quota? *
+Provide a detailed breakdown:
+
+- Expected growth and timelines
+
+- Arithmetic calculations justifying the additional quota
+
+- Daily usage pattern (total number of calls and peak QPS)
+
+- Expected number of calls
+
+Explain in detail how you have used YouTube API Services today *
+Provide a detailed breakdown of API calls currently being made by the API Client and what they are used for
+What functionality would your API Client be lacking without more quota? *
+What potential workarounds would you use to compensate for less quota? (e.g. decreased feature set, estimations, smaller sampling) *
+E.g. decreased feature set, estimated change in usage, etc.
+Acknowledgement of YouTube API Services Terms of Service and Developer Policies
+I have read and agree to the YouTube API Services Terms of Service (including the Developer Policies and Google Privacy Policy) and my current and proposed access to, and use of, YouTube API Service(s) comply with the YouTube API Services Terms of Service. *
+
+Yes
+If I provide a demo account and instructions on how Google can access my API Client, I understand and agree that Google is not bound to any terms of service or policies that applies to such account or access to my API Client. *
+
+I agree
+The above facts are true to the best of my knowledge and I understand that should the above facts be found to be untrue, YouTube may terminate my API Client's access to the YouTube API Services according to YouTube's Terms of Service and Developer Policies *
+
+I agree
+A copy of your responses will be emailed to the address that you provided.
+
+Note: Multiple file uploads and file size greater than 10 MB will result in an error during submission
+Some account and system information will be sent to Google, and support calls and chats may be recorded. We will use this information to improve support quality and training, to help address technical issues and to improve our products and services, subject to our privacy policy and Terms of Service. Translation services may be used in chats and email.

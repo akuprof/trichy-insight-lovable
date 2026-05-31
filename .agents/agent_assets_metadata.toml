@@ -1,0 +1,139 @@
+uploads = []
+
+[[generated]]
+id = "C7dJn9QrE2pwGjpi-NR1g"
+uri = "file://artifacts/mockup-sandbox/public/images/hero.png"
+type = "image"
+title = "Trichy Rockfort temple sunset"
+
+[[generated]]
+id = "66j7ppVz77v0aBwiuQQm0"
+uri = "file://artifacts/mockup-sandbox/public/images/grid1.png"
+type = "image"
+title = "Local market scene TN"
+
+[[generated]]
+id = "Ja9-xfvSvi4SWNjuQd6Bj"
+uri = "file://artifacts/mockup-sandbox/public/images/grid2.png"
+type = "image"
+title = "Politicians meeting TN"
+
+[[generated]]
+id = "kt6VJWx_fyBpvwfPs3Sa-"
+uri = "file://artifacts/mockup-sandbox/public/images/grid3.png"
+type = "image"
+title = "Traffic street India"
+
+[[generated]]
+id = "ePuBZVHux4vw6dd80N0nU"
+uri = "file://artifacts/trichy-insight/src/assets/hero-banner.png"
+type = "image"
+title = "trichy cityscape hero"
+
+[[outputs]]
+id = "J2ljqpXSFOkYciErQqJbH"
+uri = "file://artifacts/mockup-sandbox/public/images/hero-bg.jpg"
+type = "image"
+title = "Trichy city view, Tamil Nadu, India"
+
+[[outputs]]
+id = "Uyphx1EYnCx3fTTzkl7nJ"
+uri = "file://artifacts/mockup-sandbox/public/images/news-1.jpg"
+type = "image"
+title = "indian city street traffic with auto rickshaws"
+
+[[outputs]]
+id = "fFMXLY_iV0CopDEvA4QQ0"
+uri = "file://artifacts/mockup-sandbox/public/images/news-2.jpg"
+type = "image"
+title = "indian politician at a rally or speaking"
+
+[[outputs]]
+id = "snWUwQ2Y4mkWED_cb6wvb"
+uri = "file://artifacts/mockup-sandbox/public/images/news-3.jpg"
+type = "image"
+title = "cricket match action shot"
+
+[[outputs]]
+id = "tQnL9CIStsX5EobSLZYmd"
+uri = "file://artifacts/mockup-sandbox/public/images/news-4.jpg"
+type = "image"
+title = "traditional south indian festival setup"
+
+[[outputs]]
+id = "f6w0m6uDVWhxgOZMFiQQO"
+uri = "file://artifacts/mockup-sandbox/public/images/news-5.jpg"
+type = "image"
+title = "indian students in classroom"
+
+[[outputs]]
+id = "K9MfcSAQYmEnMOGQxJ_Re"
+uri = "file://artifacts/mockup-sandbox/public/images/news_1.jpg"
+type = "image"
+title = "Political news rally india"
+
+[[outputs]]
+id = "DQoP-4ojN4rHqF8yN5xwJ"
+uri = "file://artifacts/mockup-sandbox/public/images/news_2.jpg"
+type = "image"
+title = "Political news rally india"
+
+[[outputs]]
+id = "Pl1QnBejlmo-dS9m09HXN"
+uri = "file://artifacts/mockup-sandbox/public/images/news_3.jpg"
+type = "image"
+title = "Political news rally india"
+
+[[outputs]]
+id = "XDmln4TSmUESGCFhXwHJk"
+uri = "file://artifacts/mockup-sandbox/public/images/news_4.jpg"
+type = "image"
+title = "Political news rally india"
+
+[[outputs]]
+id = "I4HQ7u3ocVi04Ztbn-t12"
+uri = "file://artifacts/mockup-sandbox/public/images/category_1.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "oSMQkRK0qvurOA3WX0r-S"
+uri = "file://artifacts/mockup-sandbox/public/images/category_2.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "IgkqJ68X9rBYcSQmE94sh"
+uri = "file://artifacts/mockup-sandbox/public/images/category_3.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "IC04ejR7ZglLEj7CJOahv"
+uri = "file://artifacts/mockup-sandbox/public/images/category_4.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "Rfwf50CY9rsh2MKWVtdGB"
+uri = "file://artifacts/mockup-sandbox/public/images/category_5.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "dFYSLu00EXG6KZDqnAGZ_"
+uri = "file://artifacts/mockup-sandbox/public/images/category_6.jpg"
+type = "image"
+title = "Indian market street food"
+
+[[outputs]]
+id = "mg2xxNHwLnJ-_mO0rmGFN"
+uri = "file://supabase-backup-20260515-0901.tar.gz"
+type = "unspecified"
+title = "Trichy Insight — Supabase Backup (May 15, 2026)"
+
+[[outputs]]
+id = "PNAIp1SHnI-amGBD_Jk1l"
+uri = "file://trichy-insight-lovable.zip"
+type = "unspecified"
+title = "Trichy Insight — Lovable.dev Migration Package"

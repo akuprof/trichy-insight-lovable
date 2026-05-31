@@ -1,0 +1,91 @@
+CMS Dashboard
+Trichy Insight — Content Management
+
+New Article
+வெளியேறு
+Dashboard
+New Article
+AI Workshop
+Channels
+Aggregator
+Zapier
+Ads
+Video Reel
+Settings
+Analytics
+Indexing
+Google Instant Indexing
+Google Indexing API மூலம் புதிய செய்திகளை நிமிடங்களில் Google Search-ல் தோன்ற வைக்கலாம். வெளியிடும்போது தானாக அனுப்பப்படும் — இங்கே கையேடாக அல்லது மொத்தமாக அனுப்பலாம்.
+
+Service Account நிலை
+
+கட்டமைக்கப்பட்டது (Configured)
+Service Account: indexinapi@eco-byte-464400-f3.iam.gserviceaccount.com
+
+வெளியீடும்போது தானாக நிமிடங்களில் Google-ல் அனுப்பப்படும்.
+
+தானியங்கி Indexing
+புதிய செய்திகள் வெளியிடும்போது Google-க்கு தானாக அனுப்பப்படும்
+
+புதிய செய்தி வெளியீடு
+
+POST /api/publish
+
+URL_UPDATED
+செய்தி திருத்தம்
+
+PATCH /api/publish/:id
+
+URL_UPDATED
+Dashboard Toggle
+
+Publish Switch
+
+URL_UPDATED
+மொத்த Indexing (Bulk)
+வெளியிடப்பட்ட அனைத்து செய்திகளையும் Google-க்கு அனுப்பவும்
+
+Google Indexing API quota: 200 URLs/day. ஒவ்வொரு URL-க்கும் 120ms delay செய்யப்படும் (rate limit தவிர்க்க). AUTOMATION_API_KEY தேவை.
+
+அனைத்தையும் Index செய்
+Search Console உரிமை நிரூபிப்பு (Alternative)
+"Failed to add user" பிழை வந்தால் இதை பயன்படுத்துங்கள் — Service account-ஐ தானாக Owner ஆக்கும்.
+
+1
+கோப்பு உருவாக்கு
+2
+Deploy செய்
+3
+உரிமை உறுதி செய்
+Google-ல் இருந்து verification கோப்பை பெற்று உங்கள் தளத்தில் தானாக வைக்கும்.
+
+Verification கோப்பு உருவாக்கு
+ENOENT: no such file or directory, open '/home/artifacts/trichy-insight/public/googlef39a7624a91524e4.html'
+
+Setup வழிகாட்டி
+1
+Google Search Console-ல் உரிமை நிரூபிக்கவும்
+
+search.google.com/search-console → Add property → trichyinsight.online → Verify ownership.
+
+2
+Google Cloud Console-ல் Service Account உருவாக்கவும்
+
+console.cloud.google.com → IAM & Admin → Service Accounts → Create Service Account. JSON key download செய்யுங்கள்.
+
+3
+Indexing API Enable செய்யவும்
+
+Cloud Console → APIs & Services → Library → "Web Search Indexing API" → Enable.
+
+4
+Search Console-ல் Service Account சேர்க்கவும்
+
+Search Console → Settings → Users and permissions → Add user → Service account email paste செய்யுங்கள் → Owner அனுமதி தரவும்.
+
+5
+Replit Secret சேர்க்கவும்
+
+Replit Secrets → GOOGLE_SERVICE_ACCOUNT_JSON → JSON key file-ஐ முழுவதும் paste செய்யுங்கள்.
+
+குறிப்பு: Google Indexing API quota: 200 URLs/day, 600 calls/minute. JobPosting மற்றும் BroadcastEvent schema இல்லாத URLs-க்கு GoogleIndexing API docs ↗
