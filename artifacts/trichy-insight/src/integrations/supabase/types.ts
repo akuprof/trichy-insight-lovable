@@ -16,6 +16,10 @@ export type Database = {
     Tables: {
       news_posts: {
         Row: {
+          original_reporting: boolean
+          sponsored: boolean
+          source_url: string | null
+          author_name: string | null
           category: string
           content: string
           cover_image_url: string | null
@@ -34,6 +38,10 @@ export type Database = {
           video_url: string | null
         }
         Insert: {
+          original_reporting?: boolean
+          sponsored?: boolean
+          source_url?: string | null
+          author_name?: string | null
           category: string
           content?: string
           cover_image_url?: string | null
@@ -52,6 +60,10 @@ export type Database = {
           video_url?: string | null
         }
         Update: {
+          original_reporting?: boolean
+          sponsored?: boolean
+          source_url?: string | null
+          author_name?: string | null
           category?: string
           content?: string
           cover_image_url?: string | null
