@@ -68,23 +68,25 @@ router.get("/news/:slug", async (req, res) => {
   }
 
   // Social bot — fetch article data and return OG-rich HTML
-  let data: Record<string, string> | null = null;
+  let data: { title: string; excerpt: string | null; cover_image_url: string | null; category: string; published_at: string | null; created_at: string; updated_at: string; original_reporting: boolean; sponsored: boolean; author_name: string | null } | null = null;
   try {
     const url = process.env.VITE_SUPABASE_URL || "";
     const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || "";
     if (!url || !key) throw new Error("Supabase env vars not set");
     const result = await createClient(url, key)
       .from("news_posts")
-      .select("title, slug, excerpt, cover_image_url, category, published_at")
+      .select("title, slug, excerpt, cover_image_url, category, published_at, created_at, updated_at, original_reporting, sponsored, author_name")
       .eq("slug", slug)
       .eq("is_published", true)
       .maybeSingle();
     data = result.data;
     if (result.error) {
       console.error("[og] Supabase error:", result.error.message);
+      return res.status(503).send("Article temporarily unavailable");
     }
   } catch (err) {
     console.error("[og] Supabase threw:", err);
+    return res.status(503).send("Article temporarily unavailable");
   }
 
   const title = data?.title ?? SITE_NAME;
@@ -92,7 +94,9 @@ router.get("/news/:slug", async (req, res) => {
     data?.excerpt ??
     "திருச்சிராப்பள்ளி மாவட்டத்தின் நம்பகமான தமிழ் செய்தி தளம்.";
   const image = data?.cover_image_url ?? DEFAULT_IMAGE;
-  const publishedAt = data?.published_at ?? new Date().toISOString();
+  if (!data) return res.status(404).send("Article unavailable");
+  const publishedAt = data.published_at ?? data.created_at;
+  const authorName = data.original_reporting ? "அக்பர் அலி சிராஜுதீன்" : data.author_name?.trim() || "Trichy Insight செய்திப் பிரிவு";
   const category = data?.category ?? "News";
 
   const jsonLd = JSON.stringify({
@@ -102,8 +106,8 @@ router.get("/news/:slug", async (req, res) => {
     "description": description,
     "image": [image],
     "datePublished": publishedAt,
-    "dateModified": publishedAt,
-    "author": { "@type": "Organization", "name": "Trichy Insight செய்திப் பிரிவு", "url": `${SITE_URL}/about#newsroom` },
+    "dateModified": data.updated_at || publishedAt,
+    "author": { "@type": data.original_reporting || data.author_name?.trim() ? "Person" : "Organization", "name": authorName, "url": SITE_URL + (data.original_reporting ? "/about#reporter" : "/about#newsroom") },
     "publisher": {
       "@type": "Organization",
       "name": SITE_NAME,
@@ -147,10 +151,12 @@ router.get("/news/:slug", async (req, res) => {
   <meta name="twitter:image" content="${escapeHtml(image)}" />
 
   <!-- JSON-LD structured data -->
-  <script type="application/ld+json">${jsonLd}</script>
+  <script type="application/ld+json">${jsonLd.replace(/</g, '\\u003c')}</script>
 </head>
 <body>
   <h1>${escapeHtml(title)}</h1>
+  <p>${escapeHtml(authorName)} · <time datetime="${publishedAt}">${publishedAt}</time></p>
+  ${data.sponsored ? "<p>கட்டணப் பதிவு</p>" : ""}
   <p>${escapeHtml(description)}</p>
   <a href="${articleUrl}">Read the full article on ${SITE_NAME}</a>
 </body>

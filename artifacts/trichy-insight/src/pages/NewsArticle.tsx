@@ -109,6 +109,8 @@ const NewsArticle = () => {
   const [activeReactions, setActiveReactions] = useState<Set<Reaction>>(new Set());
   const [reactionCounts, setReactionCounts] = useState<Record<Reaction, number>>({ like: 0, insightful: 0, support: 0 });
 
+  const authorName = post?.original_reporting ? "அக்பர் அலி சிராஜுதீன்" : post?.author_name?.trim() || "Trichy Insight செய்திப் பிரிவு";
+  const authorPath = post?.original_reporting ? "/about#reporter" : "/about#newsroom";
   const readingTime = useMemo(() => (post ? getReadingTime(post.content) : ""), [post]);
 
   useEffect(() => {
@@ -209,7 +211,7 @@ const NewsArticle = () => {
     ensureMetaTag("property", "article:published_time", datePublished);
     ensureMetaTag("property", "article:modified_time", dateModified);
     ensureMetaTag("property", "article:section", post.category);
-    ensureMetaTag("property", "article:author", "Trichy Insight செய்திப் பிரிவு");
+    ensureMetaTag("property", "article:author", authorName);
 
     // Twitter / X
     ensureMetaTag("name", "twitter:card", "summary_large_image");
@@ -235,7 +237,7 @@ const NewsArticle = () => {
       "image": post.cover_image_url
         ? [{ "@type": "ImageObject", "url": post.cover_image_url }]
         : undefined,
-      "author": [{ "@type": "Organization", "name": "Trichy Insight செய்திப் பிரிவு", "url": "https://trichyinsight.online/about#newsroom" }],
+      "author": [{ "@type": post.original_reporting || post.author_name?.trim() ? "Person" : "Organization", "name": authorName, "url": new URL(authorPath, canonical).href }],
       "publisher": {
         "@type": "NewsMediaOrganization",
         "name": "Trichy Insight",
@@ -346,19 +348,23 @@ const NewsArticle = () => {
             <Badge variant="outline" className="text-primary border-primary font-heading uppercase tracking-wider">
               {post.category}
             </Badge>
+            {post.sponsored && <Badge>விளம்பரம் · கட்டணப் பதிவு</Badge>}
             <h1 className="font-heading text-3xl md:text-4xl uppercase leading-tight">{post.title}</h1>
             <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
               <span className="inline-flex items-center gap-1.5">
-                <Link to="/about#newsroom" className="underline">Trichy Insight செய்திப் பிரிவு</Link>
+                <Link to={authorPath} className="underline">{post.original_reporting && "சொந்தச் செய்தி · "}{authorName}</Link>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Calendar className="h-4 w-4" />
-                {new Date(post.published_at || post.created_at).toLocaleString("ta-IN")}
+                வெளியானது <time dateTime={post.published_at || post.created_at}>{new Date(post.published_at || post.created_at).toLocaleString("ta-IN", { timeZone: "Asia/Kolkata" })} IST</time>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="h-4 w-4" />
                 {readingTime} படிக்க
               </span>
+              {Date.parse(post.updated_at) > Date.parse(post.published_at || post.created_at) + 60_000 && (
+                <span>புதுப்பித்தது <time dateTime={post.updated_at}>{new Date(post.updated_at).toLocaleString("ta-IN", { timeZone: "Asia/Kolkata" })} IST</time></span>
+              )}
               {(post.meta_keywords || []).slice(0, 3).length > 0 && (
                 <span className="inline-flex items-center gap-1.5">
                   <Tags className="h-4 w-4" />
@@ -366,6 +372,7 @@ const NewsArticle = () => {
                 </span>
               )}
             </div>
+            {post.source_url && /^https?:\/\//i.test(post.source_url) && <a className="underline" href={post.source_url}>மூல ஆதாரம்</a>}
           </header>
 
           <Card className="border-border">

@@ -87,7 +87,7 @@ const HeroSection = () => {
               </p>
             )}
             <div className="flex items-center gap-4 text-sm text-slate-300 mb-6">
-              <span className="font-semibold text-white">Trichy Insight Desk</span>
+              <span className="font-semibold text-white">Trichy Insight</span>
               <span>•</span>
               <span className="flex items-center gap-1">
                 <Clock className="w-4 h-4" />

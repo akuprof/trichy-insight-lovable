@@ -35,8 +35,9 @@ const About = () => {
 
         <section id="newsroom" className="mb-10">
           <h2 className="font-heading text-sm text-primary mb-3">வெளியீட்டு விவரங்கள்</h2>
-          <p>நிறுவனர், உரிமையாளர், பதிப்பாளர் மற்றும் பொறுப்பாசிரியர்: <a className="underline" href="https://akbaraku.info">Akbar Ali Sirajudeen</a></p>
+          <p>நிறுவனர், உரிமையாளர், பதிப்பாளர் மற்றும் பொறுப்பாசிரியர்: <a className="underline" href="https://akbaraku.info">அக்பர் அலி சிராஜுதீன் (Akbar Ali Sirajudeen)</a></p>
           <p className="mt-2 text-sm text-muted-foreground">Trichy Insight செய்திப் பிரிவின் செய்தித் தேர்வு, தகவல் சரிபார்ப்பு, வெளியீடு மற்றும் திருத்தங்களுக்கு இவர் பொறுப்பேற்கிறார்.</p>
+          <p id="reporter" className="mt-2 text-sm">Trichy Insight-ன் சொந்தச் செய்திகளை அக்பர் அலி சிராஜுதீன் சேகரிக்கிறார். நேரடிப் பேட்டி, களத்தில் பதிவு செய்த தகவல், ஆவண ஆய்வு அல்லது அதிகாரிகளிடம் கேட்டுப் பெற்ற பதில் ஆகியவற்றை அடிப்படையாகக் கொண்ட செய்திகளில் அவரது பெயர் இடம்பெறும்.</p>
           <p className="mt-2 text-sm">ஒரு செய்தியில் திருத்தம் தேவைப்பட்டால், செய்தியின் இணைப்பையும் திருத்த வேண்டிய விவரத்தையும் <a className="underline" href="mailto:akbarzoozoo666@gmail.com">akbarzoozoo666@gmail.com</a> என்ற முகவரிக்கு அனுப்பலாம்.</p>
         </section>
 

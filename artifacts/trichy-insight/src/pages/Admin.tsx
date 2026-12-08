@@ -51,6 +51,9 @@ type SocialPublishSettings = {
 };
 
 interface NewsFormState {
+  original_reporting: boolean;
+  sponsored: boolean;
+  source_url: string;
   title: string;
   slug: string;
   category: string;
@@ -66,6 +69,9 @@ interface NewsFormState {
 }
 
 const emptyForm: NewsFormState = {
+  original_reporting: false,
+  sponsored: false,
+  source_url: "",
   title: "",
   slug: "",
   category: "",
@@ -648,6 +654,9 @@ const Admin = () => {
     setSaving(true);
 
     const payload: Record<string, unknown> = {
+      original_reporting: form.original_reporting,
+      sponsored: form.sponsored,
+      source_url: form.source_url.trim() || null,
       title: form.title.trim(),
       slug: finalSlug,
       category: finalCategory,
@@ -659,7 +668,7 @@ const Admin = () => {
       meta_description: form.meta_description.trim() || null,
       meta_keywords: keywordArray,
       is_published: form.is_published,
-      published_at: form.is_published ? new Date().toISOString() : isScheduled ? form.scheduled_at : null,
+      published_at: form.is_published ? (posts.find((p) => p.id === editingId && p.is_published)?.published_at ?? new Date().toISOString()) : isScheduled ? form.scheduled_at : null,
     };
 
     const query = editingId
@@ -713,6 +722,9 @@ const Admin = () => {
   const handleEdit = (post: NewsPost) => {
     setEditingId(post.id);
     setForm({
+      original_reporting: post.original_reporting,
+      sponsored: post.sponsored,
+      source_url: post.source_url || "",
       title: post.title,
       slug: post.slug,
       category: post.category,
@@ -1208,6 +1220,13 @@ const Admin = () => {
                         />
                       </div>
 
+                      <fieldset className="space-y-3">
+                        <legend>செய்தியின் மூலம்</legend>
+                        <label className="flex items-center gap-2"><input type="checkbox" checked={form.original_reporting} onChange={(e) => setForm({ ...form, original_reporting: e.target.checked })} />சொந்த ரிப்போர்ட்டிங் · அக்பர் அலி சிராஜுதீன்</label>
+                        <label className="flex items-center gap-2"><input type="checkbox" checked={form.sponsored} onChange={(e) => setForm({ ...form, sponsored: e.target.checked })} />கட்டணப் பதிவு</label>
+                        <Label htmlFor="source_url">மூலச் செய்தி அல்லது ஆவணத்தின் இணைப்பு</Label>
+                        <Input id="source_url" type="url" pattern="https?://.+" value={form.source_url} onChange={(e) => setForm({ ...form, source_url: e.target.value })} />
+                      </fieldset>
                       <div className="grid grid-cols-2 gap-4">
                         <div className="space-y-2">
                           <Label htmlFor="slug">Slug</Label>
