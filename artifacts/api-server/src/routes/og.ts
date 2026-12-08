@@ -103,7 +103,7 @@ router.get("/news/:slug", async (req, res) => {
     "image": [image],
     "datePublished": publishedAt,
     "dateModified": publishedAt,
-    "author": { "@type": "Organization", "name": SITE_NAME, "url": SITE_URL },
+    "author": { "@type": "Organization", "name": "Trichy Insight செய்திப் பிரிவு", "url": `${SITE_URL}/about#newsroom` },
     "publisher": {
       "@type": "Organization",
       "name": SITE_NAME,
