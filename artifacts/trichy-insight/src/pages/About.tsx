@@ -33,6 +33,13 @@ const About = () => {
           </p>
         </section>
 
+        <section id="newsroom" className="mb-10">
+          <h2 className="font-heading text-sm text-primary mb-3">வெளியீட்டு விவரங்கள்</h2>
+          <p>நிறுவனர், உரிமையாளர், பதிப்பாளர் மற்றும் பொறுப்பாசிரியர்: <a className="underline" href="https://akbaraku.info">Akbar Ali Sirajudeen</a></p>
+          <p className="mt-2 text-sm text-muted-foreground">Trichy Insight செய்திப் பிரிவின் செய்தித் தேர்வு, தகவல் சரிபார்ப்பு, வெளியீடு மற்றும் திருத்தங்களுக்கு இவர் பொறுப்பேற்கிறார்.</p>
+          <p className="mt-2 text-sm">ஒரு செய்தியில் திருத்தம் தேவைப்பட்டால், செய்தியின் இணைப்பையும் திருத்த வேண்டிய விவரத்தையும் <a className="underline" href="mailto:akbarzoozoo666@gmail.com">akbarzoozoo666@gmail.com</a> என்ற முகவரிக்கு அனுப்பலாம்.</p>
+        </section>
+
         {/* Business Details */}
         <section className="mb-10">
           <h2 className="font-heading text-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/30 pb-2">
@@ -87,7 +94,7 @@ const About = () => {
           <p className="text-sm text-muted-foreground mb-4">செய்திக் குறிப்புகள், விளம்பரம், அல்லது கூட்டுறவுக்கு:</p>
           <div className="flex flex-wrap justify-center gap-3">
             <a
-              href="tel:+918903952591"
+              href="tel:+919600210429"
               className="inline-flex items-center gap-2 bg-primary text-primary-foreground text-xs font-heading uppercase tracking-wider px-5 py-2.5 hover:bg-primary/90 transition-colors"
             >
               <Phone className="h-3.5 w-3.5" />

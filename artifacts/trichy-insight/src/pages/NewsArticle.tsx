@@ -209,7 +209,7 @@ const NewsArticle = () => {
     ensureMetaTag("property", "article:published_time", datePublished);
     ensureMetaTag("property", "article:modified_time", dateModified);
     ensureMetaTag("property", "article:section", post.category);
-    ensureMetaTag("property", "article:author", "Trichy Insight");
+    ensureMetaTag("property", "article:author", "Trichy Insight செய்திப் பிரிவு");
 
     // Twitter / X
     ensureMetaTag("name", "twitter:card", "summary_large_image");
@@ -235,7 +235,7 @@ const NewsArticle = () => {
       "image": post.cover_image_url
         ? [{ "@type": "ImageObject", "url": post.cover_image_url }]
         : undefined,
-      "author": [{ "@type": "Organization", "name": "Trichy Insight", "url": "https://trichyinsight.online" }],
+      "author": [{ "@type": "Organization", "name": "Trichy Insight செய்திப் பிரிவு", "url": "https://trichyinsight.online/about#newsroom" }],
       "publisher": {
         "@type": "NewsMediaOrganization",
         "name": "Trichy Insight",
@@ -348,6 +348,9 @@ const NewsArticle = () => {
             </Badge>
             <h1 className="font-heading text-3xl md:text-4xl uppercase leading-tight">{post.title}</h1>
             <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+              <span className="inline-flex items-center gap-1.5">
+                <Link to="/about#newsroom" className="underline">Trichy Insight செய்திப் பிரிவு</Link>
+              </span>
               <span className="inline-flex items-center gap-1.5">
                 <Calendar className="h-4 w-4" />
                 {new Date(post.published_at || post.created_at).toLocaleString("ta-IN")}
